@@ -5,12 +5,33 @@ It is writen be lightwieght and you do not need have zookepper client or server 
 
 Follow main interface exists 
 
+method
+* Select()
+  - calling on solr url http://localhost:8393/solr/corename/select
+
+* SelectAsync()
+  - calling on solr url http://localhost:8393/solr/corename/select
+
+Schema()
+  - calling on solr url http://localhost:8393/solr/corename/schema
+
+* SchemaAsync()
+  - calling on solr url http://localhost:8393/solr/corename/schema
+
+* SchemaFields()
+  - calling on solr url http://localhost:8393/solr/corename/schema/fields
+
+* SchemaFieldsAsync()
+  - calling on solr url http://localhost:8393/solr/corename/schema/fields
+
+
+
 Select
 SelectAsync
 They calling on solr http/https api collection/select and support everything solr support no limit at all,
 it change from Get to Post when it need it, if postdata is null it will be using Get method instead for post.
 
-## Example
+## Select Example
 
     string jsonData
     SolrHTTPClient solr;
