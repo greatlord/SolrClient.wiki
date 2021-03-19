@@ -5,14 +5,14 @@ It is writen be lightwieght and you do not need have zookepper client or server 
 
 Follow main interface exists 
 
-method
+**method**
 * Select()
   - calling on solr url http://localhost:8393/solr/corename/select
 
 * SelectAsync()
   - calling on solr url http://localhost:8393/solr/corename/select
 
-Schema()
+* Schema()
   - calling on solr url http://localhost:8393/solr/corename/schema
 
 * SchemaAsync()
