@@ -41,10 +41,9 @@ it change from Get to Post when it need it, if postdata is null it will be using
 
     // Setup config without basic auth;
     cfg.solrServerUrl = "http://srv5.greatlord.com:8983";
-    cfg.solrCore = new SolrHTTP.CoreConfig[1];
-    cfg.solrCore[0] = new CoreConfig();
 
-    cfg.solrCore[0].coreName = "techproducts";
+
+    cfg.coreName = "techproducts";
 
     // create solr http client
     solr = new SolrHTTPClient(cfg);
